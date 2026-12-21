@@ -76,11 +76,23 @@ Changing a region setting does not guarantee that every connectivity issue will 
 | Current release | v1.0 |
 | Package name | `lab.sadek.syriawifi` |
 
-## 🛠️ Development
+## 👥 Credits & acknowledgements
 
-Developed by **Sadek XL** with assistance from **Claude (Anthropic)**.
+<div align="center">
 
-The currently published repository contains the project documentation and APK release. The original source project and reproducible build instructions have not yet been published.
+### Sadek XL
+**Project creator & developer**
+
+[GitHub profile](https://github.com/sadekxl)
+
+### Claude (Anthropic)
+**AI development assistant**
+
+Assisted with the development process, problem-solving, and project documentation.
+
+</div>
+
+SyriaWiFiFix was created and is maintained by Sadek XL. Claude is credited for AI assistance and is not a GitHub account contributor.
 
 ## 🐛 Feedback & contributions
 
