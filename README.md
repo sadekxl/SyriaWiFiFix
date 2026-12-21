@@ -4,9 +4,11 @@
 
 # 🇸🇾 SyriaWiFiFix
 
-**An Android utility for inspecting Wi-Fi region settings and troubleshooting connectivity.**
+**SyriaWiFiFix is an Android Wi-Fi region checker and troubleshooting utility.**
 
-Built with a focus on connectivity issues reported in Syria — designed for Android users worldwide.
+It helps users inspect the Wi-Fi country code (regulatory domain) reported by an Android device and, on compatible devices, manage supported region settings. The project focuses on Wi-Fi connectivity issues reported in Syria, while being useful to Android users worldwide. It does not guarantee a fix for every Wi-Fi problem.
+
+**بالعربية:** سوريا واي فاي فيكس (SyriaWiFiFix) تطبيق أندرويد لفحص رمز بلد أو منطقة الواي فاي ومساعدة المستخدمين على تشخيص بعض مشاكل الاتصال، مع تركيز خاص على المشاكل التي يواجهها المستخدمون في سوريا. تختلف الإمكانيات حسب الجهاز وإصدار أندرويد، ولا يضمن التطبيق حل جميع مشاكل الواي فاي.
 
 [![Latest Release](https://img.shields.io/github/v/release/sadekxl/SyriaWiFiFix?display_name=tag&style=for-the-badge&color=2585ff)](https://github.com/sadekxl/SyriaWiFiFix/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/sadekxl/SyriaWiFiFix/total?style=for-the-badge&color=168bff)](https://github.com/sadekxl/SyriaWiFiFix/releases)
