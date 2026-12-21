@@ -47,11 +47,11 @@ Changing this setting does not guarantee that every Wi-Fi issue will be fixed. R
 
 ## 📦 Downloads
 
-No verified public release is available yet. Installable APKs will be published through the repository's **Releases** section after testing.
+**APK:** The current build is being prepared for publication. The APK file still needs to be uploaded to the repository or attached to a GitHub Release before a public download link can be provided.
 
 ## 🛠️ Development
 
-This repository is being prepared as the public home of SyriaWiFiFix. The original development conversation is no longer available, so the source project and build instructions still need to be recovered or recreated and reviewed before contributions or reproducible builds can be provided.
+This Android APK was developed by Sadek XL with assistance from **Claude (Anthropic)**. This repository is the public home of SyriaWiFiFix. The original source project and build instructions still need to be recovered or recreated and reviewed before contributions or reproducible builds can be provided.
 
 ## 🤝 Contributions
 
@@ -63,6 +63,6 @@ A license will be added once the source code is published. Until then, no permis
 
 ---
 
-**Built by Sadek XL · A SadekLab project**
+**Developed by Sadek XL with assistance from Claude · A SadekLab project**
 
 [GitHub](https://github.com/sadekxl) · [Repository](https://github.com/sadekxl/SyriaWiFiFix)
