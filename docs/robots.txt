@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sadekxl.github.io/SyriaWiFiFix/sitemap.xml
