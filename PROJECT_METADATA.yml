@@ -57,3 +57,42 @@ topics:
   - sadeklab
   - sadek-xl
 license: "Not specified; do not assume open-source redistribution permissions"
+
+# Repository presentation metadata
+github_about:
+  short_description: "Android Wi-Fi region checker and troubleshooting utility"
+  website: "https://sadekxl.github.io/SyriaWiFiFix/"
+  topics:
+    - android
+    - android-app
+    - wifi
+    - wifi-troubleshooting
+    - wifi-country-code
+    - regulatory-domain
+    - java
+    - xml
+    - gradle
+    - syria
+    - sadeklab
+    - sadek-xl
+visual_identity:
+  style: "dark technology"
+  primary_palette:
+    - "#050b18"
+    - "#0b1c38"
+    - "#123e70"
+  accent_palette:
+    - "#38bdf8"
+    - "#2563eb"
+    - "#8be9ff"
+  effects:
+    - "layered blue gradients"
+    - "top-to-bottom dark fade"
+    - "soft radial glow"
+    - "subtle technical dot grid"
+  readme_banner: "assets/syriawififix-banner.svg"
+  banner_dimensions: "1280x420"
+language_policy:
+  - "GitHub Languages is calculated from recognized source files."
+  - "Do not add fake source files or manually claim language percentages."
+  - "APK and DEX binaries are not source languages."
