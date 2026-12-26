@@ -37,6 +37,14 @@ The project gives particular attention to connectivity problems experienced by u
 
 Feature availability depends on the Android version, device firmware, Wi-Fi implementation, and granted privileges.
 
+## 📱 Tested devices
+
+The following device and software configuration has been tested:
+
+- **Samsung Galaxy S21 5G (SM-G991B, Exynos)** — running **LineageOS 23.2 (unofficial)**.
+
+Compatibility may vary across firmware versions, Android builds, and device variants. A successful test on one configuration does not guarantee identical behavior on all devices.
+
 ## 📥 Download
 
 <div align="center">
