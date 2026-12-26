@@ -56,7 +56,7 @@ topics:
   - mobile-utilities
   - sadeklab
   - sadek-xl
-license: "Not specified; do not assume open-source redistribution permissions"
+license: "MIT for original Sadek XL-authored source code and documentation only; pre-existing APK/DEX binaries, third-party materials, dependencies, trademarks, and separately licensed assets are excluded"
 
 # Repository presentation metadata
 github_about:
