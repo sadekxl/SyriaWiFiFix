@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SyriaWiFiFix</string>
+    <string name="intro">Inspect the Wi-Fi country or region code reported by this device.</string>
+    <string name="refresh">Refresh status</string>
+    <string name="working">Checking Wi-Fi status…</string>
+    <string name="diagnostic_unavailable">This Android build does not expose the Wi-Fi country-code diagnostic.</string>
+    <string name="country_code_unknown">No country code was reported.</string>
+    <string name="country_code_result">Reported Wi-Fi country code: %1$s</string>
+</resources>
