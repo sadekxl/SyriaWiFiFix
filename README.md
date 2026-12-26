@@ -104,6 +104,10 @@ Assisted with the development process, problem-solving, and project documentatio
 
 SyriaWiFiFix was created and is maintained by Sadek XL. Claude is credited for AI assistance and is not a GitHub account contributor.
 
+## 🧩 Source reconstruction
+
+The original APK archive did not include the original Android Studio project or Java source files. A clearly separated, work-in-progress Java reconstruction scaffold is available in [`source-reconstruction/`](source-reconstruction/README.md). It is new reconstruction work, not a claim that the original source has been recovered exactly. The initial scaffold focuses on read-only Wi-Fi country-code inspection; device compatibility and Android builds still need verification.
+
 ## 🐛 Feedback & contributions
 
 Found a problem or have compatibility feedback? [Open an issue](https://github.com/sadekxl/SyriaWiFiFix/issues).
