@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or reference SyriaWiFiFix, please cite this project."
+title: "SyriaWiFiFix"
+type: software
+authors:
+  - family-names: "XL"
+    given-names: "Sadek"
+    affiliation: "SadekLab"
+repository-code: "https://github.com/sadekxl/SyriaWiFiFix"
+abstract: >-
+  An Android utility for inspecting the Wi-Fi country/region code reported by
+  a device and requesting supported region-setting changes on compatible
+  devices. The project focuses on connectivity troubleshooting reported in
+  Syria while being intended for Android users worldwide.
+keywords:
+  - Android
+  - Wi-Fi
+  - Wi-Fi country code
+  - regulatory domain
+  - troubleshooting
+  - Syria
+version: "1.0"
