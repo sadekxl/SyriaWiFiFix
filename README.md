@@ -14,6 +14,7 @@ It helps users inspect the Wi-Fi country code (regulatory domain) reported by an
 [![Downloads](https://img.shields.io/github/downloads/sadekxl/SyriaWiFiFix/total?style=for-the-badge&color=168bff)](https://github.com/sadekxl/SyriaWiFiFix/releases)
 [![Platform](https://img.shields.io/badge/platform-Android-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#)
 [![Maintained by](https://img.shields.io/badge/maintained%20by-Sadek%20XL-111827?style=for-the-badge)](https://github.com/sadekxl)
+[![License](https://img.shields.io/badge/license-MIT-3da639?style=for-the-badge)](LICENSE)
 
 **[⬇️ Download APK](https://github.com/sadekxl/SyriaWiFiFix/releases/latest)** · **[Releases](https://github.com/sadekxl/SyriaWiFiFix/releases)** · **[Report a problem](https://github.com/sadekxl/SyriaWiFiFix/issues)**
 
@@ -116,7 +117,7 @@ When reporting an issue, include your device model, Android version, and a clear
 
 ## 📄 License
 
-A software license has not yet been added. Until a license is published, the repository content is not granted an open-source license or additional redistribution permissions.
+Original source code and documentation authored by Sadek XL are licensed under the [MIT License](LICENSE). This grant does **not** automatically cover pre-existing APK/DEX binaries, third-party materials, dependencies, trademarks, or assets with separate ownership or license terms. See the scope and exclusions in the license file before reusing those materials.
 
 ---
 
