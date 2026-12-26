@@ -3,9 +3,9 @@ MIT License
 Copyright (c) 2026 Sadek XL
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of the original project contributions covered by this license (the "Software"),
-to deal in the Software without restriction, including without limitation the
-rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
@@ -22,12 +22,12 @@ SOFTWARE.
 
 SCOPE AND EXCLUSIONS
 
-This license applies only to original source code and documentation authored
-by Sadek XL for this repository, including the new source-reconstruction/
+For this repository, "Software" means only original source code and
+documentation authored by Sadek XL, including the new source-reconstruction/
 scaffold and original project documentation.
 
-It does not grant rights to third-party materials, dependencies, trademarks,
-logos, or pre-existing APK/DEX/binary artifacts whose ownership or licensing
-may be different. Such materials remain subject to their own applicable
-licenses and permissions. If a file contains a separate license or notice,
-that separate notice takes precedence for that file.
+This license does not grant rights to third-party materials, dependencies,
+trademarks, logos, or pre-existing APK/DEX/binary artifacts whose ownership or
+licensing may be different. Such materials remain subject to their own
+applicable licenses and permissions. If a file contains a separate license
+or notice, that separate notice takes precedence for that file.
