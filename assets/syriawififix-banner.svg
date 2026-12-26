@@ -1,21 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#102d52"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58c7ff"/><stop offset="1" stop-color="#2878ff"/></linearGradient>
-  <radialGradient id="glow"><stop offset="0" stop-color="#168bff" stop-opacity=".28"/><stop offset="1" stop-color="#168bff" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
-<circle cx="1000" cy="110" r="260" fill="url(#glow)"/>
-<circle cx="1080" cy="310" r="180" fill="url(#glow)"/>
-<g opacity=".13" stroke="#8fcfff" fill="none"><path d="M0 290H1200M0 70H1200M780 0V360M1120 0V360"/><circle cx="1000" cy="180" r="125"/><circle cx="1000" cy="180" r="165"/></g>
-<g transform="translate(835 68)" fill="none" stroke="url(#accent)" stroke-width="15" stroke-linecap="round">
- <path d="M0 62Q165 -78 330 62"/><path d="M48 112Q165 12 282 112"/><path d="M99 162Q165 105 231 162"/>
- <circle cx="165" cy="210" r="10" fill="#58c7ff" stroke="none"/>
-</g>
-<g fill="#ffffff" font-family="Arial,Helvetica,sans-serif">
- <text x="76" y="142" font-size="58" font-weight="700">SyriaWiFiFix</text>
- <text x="80" y="194" font-size="23" fill="#b9d7f5">Android Wi-Fi troubleshooting utility</text>
- <text x="80" y="244" font-size="17" fill="#79bfff" letter-spacing="3">A SADEKLAB PROJECT</text>
-</g>
-<rect x="80" y="270" width="145" height="4" rx="2" fill="url(#accent)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">SyriaWiFiFix — Android Wi-Fi troubleshooting</title>
+  <desc id="desc">A dark navy and electric blue gradient banner with a glowing Wi-Fi symbol and the SyriaWiFiFix project name.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0.95" y2="1">
+      <stop offset="0" stop-color="#050b18"/>
+      <stop offset="0.48" stop-color="#0b1c38"/>
+      <stop offset="1" stop-color="#123e70"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030712" stop-opacity=".78"/>
+      <stop offset=".42" stop-color="#030712" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020617" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8be9ff"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".34"/>
+      <stop offset=".55" stop-color="#2563eb" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7dd3fc" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#9bdcff" opacity=".16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="30" fill="url(#base)"/>
+  <rect width="1280" height="420" rx="30" fill="url(#dots)"/>
+  <ellipse cx="1010" cy="205" rx="360" ry="300" fill="url(#halo)"/>
+  <ellipse cx="220" cy="-35" rx="440" ry="230" fill="#0ea5e9" opacity=".07"/>
+  <rect width="1280" height="420" rx="30" fill="url(#fade)"/>
+
+  <g opacity=".18" stroke="#7dd3fc" fill="none">
+    <path d="M0 335H1280M0 82H1280"/>
+    <path d="M780 0V420M1180 0V420"/>
+    <circle cx="1010" cy="205" r="145"/>
+    <circle cx="1010" cy="205" r="205"/>
+    <circle cx="1010" cy="205" r="265"/>
+  </g>
+
+  <g transform="translate(845 45)" fill="none" stroke="url(#blue)" stroke-linecap="round" filter="url(#glow)">
+    <path d="M5 93Q165 -42 325 93" stroke-width="17"/>
+    <path d="M55 145Q165 53 275 145" stroke-width="17"/>
+    <path d="M105 197Q165 147 225 197" stroke-width="17"/>
+    <circle cx="165" cy="247" r="12" fill="#8be9ff" stroke="none"/>
+  </g>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="82" y="146" fill="#f8fbff" font-size="66" font-weight="800" letter-spacing="-2">SyriaWiFiFix</text>
+    <text x="86" y="202" fill="#c6def7" font-size="25" font-weight="500">Android Wi-Fi troubleshooting utility</text>
+    <text x="88" y="265" fill="#7dd3fc" font-size="16" font-weight="700" letter-spacing="4">A SADEKLAB PROJECT</text>
+    <rect x="86" y="292" width="300" height="3" rx="2" fill="url(#line)"/>
+    <text x="86" y="337" fill="#9fb8d5" font-size="15" letter-spacing="2">CHECK  ·  DIAGNOSE  ·  CONNECT</text>
+  </g>
+
+  <path d="M0 405Q320 365 640 405T1280 405V420H0Z" fill="#020617" opacity=".32"/>
+  <rect x=".75" y=".75" width="1278.5" height="418.5" rx="29.25" fill="none" stroke="#93c5fd" stroke-opacity=".22" stroke-width="1.5"/>
 </svg>
