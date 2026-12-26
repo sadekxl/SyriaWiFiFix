@@ -117,7 +117,7 @@ When reporting an issue, include your device model, Android version, and a clear
 
 ## 📄 License
 
-Original source code and documentation authored by Sadek XL are licensed under the [MIT License](LICENSE). This grant does **not** automatically cover pre-existing APK/DEX binaries, third-party materials, dependencies, trademarks, or assets with separate ownership or license terms. See the scope and exclusions in the license file before reusing those materials.
+Original source code and documentation authored by Sadek XL are licensed under the [MIT License](LICENSE). This grant does **not** automatically cover pre-existing APK/DEX binaries, third-party materials, dependencies, trademarks, or assets with separate ownership or license terms. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for the exact scope and exclusions before reusing those materials.
 
 ---
 
