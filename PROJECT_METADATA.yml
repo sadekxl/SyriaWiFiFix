@@ -1,0 +1,59 @@
+# SyriaWiFiFix — project metadata
+# Maintained alongside the repository; GitHub's About fields are managed separately.
+
+name: SyriaWiFiFix
+display_name: "SyriaWiFiFix — Android Wi-Fi Region Checker"
+slug: syriawififix
+description: >-
+  Android utility to inspect the Wi-Fi country/region code and request
+  supported region-setting changes on compatible devices. Focused on
+  connectivity troubleshooting reported in Syria; intended for Android
+  users worldwide.
+description_ar: >-
+  أداة أندرويد لفحص رمز بلد/منطقة Wi-Fi وطلب تغيير الإعدادات المدعومة
+  على الأجهزة المتوافقة، مع اهتمام بمشاكل الاتصال التي يواجهها المستخدمون
+  في سوريا.
+owner: Sadek XL
+owner_github: sadekxl
+brand: SadekLab
+repository: https://github.com/sadekxl/SyriaWiFiFix
+homepage: https://github.com/sadekxl/SyriaWiFiFix
+platform: Android
+application_id: lab.sadek.syriawifi
+version_label: "1.0"
+status: "Source recovery and compatibility review"
+primary_language: "Java (inferred from DEX/class metadata; original source project not recovered)"
+other_languages:
+  - "XML (Android manifest/resources)"
+kotlin: "Not confirmed; no Kotlin source was present in the supplied archive"
+native_code: "No native .so library was identified in the supplied archive"
+build_system: "Unknown; original Gradle/Android Studio project files were not included"
+artifact_type: "Android APK"
+features:
+  - "Inspect the Wi-Fi country/region code reported by the device"
+  - "Request supported region-setting changes on compatible devices"
+  - "Restore a previous setting where supported"
+  - "Restart Wi-Fi where supported"
+  - "Optional startup behavior, subject to device and firmware support"
+requirements:
+  - "Android device"
+  - "Root privileges may be required for system-level changes"
+  - "Compatible firmware and Wi-Fi implementation"
+safety:
+  - "Use only the country/region setting matching the device's actual location and applicable regulations"
+  - "Does not promise to fix every Wi-Fi connectivity issue"
+  - "Does not claim to unlock prohibited frequencies or increase transmit power"
+topics:
+  - android
+  - android-app
+  - wifi
+  - wifi-troubleshooting
+  - wifi-country-code
+  - regulatory-domain
+  - syria
+  - android-root
+  - java
+  - mobile-utilities
+  - sadeklab
+  - sadek-xl
+license: "Not specified; do not assume open-source redistribution permissions"
