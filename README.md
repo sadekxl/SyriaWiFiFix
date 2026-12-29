@@ -2,13 +2,14 @@
 
 <div align="center">
 
-# 🇸🇾 SyriaWiFiFix
+# 🇸🇾 Syria WiFi Fix for Google Pixel
+## أداة سوريا لتشخيص مشاكل Wi-Fi على أجهزة Google Pixel
 
-**SyriaWiFiFix is an Android Wi-Fi region checker and troubleshooting utility.**
+**A community-built Android Wi-Fi troubleshooting tool, focused on Google Pixel devices and connectivity issues reported in Syria.**
 
-It helps users inspect the Wi-Fi country code (regulatory domain) reported by an Android device and, on compatible devices, manage supported region settings. The project focuses on Wi-Fi connectivity issues reported in Syria, while being useful to Android users worldwide. It does not guarantee a fix for every Wi-Fi problem.
+Syria WiFi Fix helps inspect the Wi-Fi country/region code reported by an Android device and, where supported, manage compatible region settings. Google Pixel compatibility must be verified for each model and Android build; this project is **not an official Google product**, is not affiliated with Google, and does not claim that every Pixel Wi-Fi restriction or connectivity issue can be removed.
 
-**بالعربية:** سوريا واي فاي فيكس (SyriaWiFiFix) تطبيق أندرويد لفحص رمز بلد أو منطقة الواي فاي ومساعدة المستخدمين على تشخيص بعض مشاكل الاتصال، مع تركيز خاص على المشاكل التي يواجهها المستخدمون في سوريا. تختلف الإمكانيات حسب الجهاز وإصدار أندرويد، ولا يضمن التطبيق حل جميع مشاكل الواي فاي.
+**بالعربية:** أداة مجتمعية لفحص إعدادات منطقة الواي فاي وتشخيص مشاكل الاتصال على أجهزة Android، مع تركيز خاص على أجهزة **Google Pixel** ومشاكل الاتصال التي يواجهها المستخدمون في سوريا. تختلف الإمكانيات حسب موديل الجهاز وإصدار أندرويد والصلاحيات المتاحة. **هذه الأداة ليست رسمية من Google ولا تتبع لشركة Google**، ولا تضمن إزالة جميع قيود الواي فاي أو حل كل مشاكل الاتصال.
 
 [![Latest Release](https://img.shields.io/github/v/release/sadekxl/SyriaWiFiFix?display_name=tag&style=for-the-badge&color=2585ff)](https://github.com/sadekxl/SyriaWiFiFix/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/sadekxl/SyriaWiFiFix/total?style=for-the-badge&color=168bff)](https://github.com/sadekxl/SyriaWiFiFix/releases)
@@ -24,9 +25,9 @@ It helps users inspect the Wi-Fi country code (regulatory domain) reported by an
 
 ## ✨ About
 
-SyriaWiFiFix helps users inspect the Wi-Fi country/region code reported by their Android device and manage supported settings on compatible devices.
+Syria WiFi Fix is focused on helping Google Pixel and other Android users diagnose Wi-Fi region and connectivity issues, with particular attention to problems reported in Syria.
 
-The project gives particular attention to connectivity problems experienced by users in Syria, while remaining intended for users worldwide.
+It can inspect the Wi-Fi country/region code and request supported settings changes on compatible devices. Pixel model/build compatibility is not yet established for every device, so check the tested-device information and report your results. This is an independent community project, not an official Google utility.
 
 ## 🚀 Features
 
@@ -80,7 +81,7 @@ Changing a region setting does not guarantee that every connectivity issue will 
 
 | | |
 |---|---|
-| Project | SyriaWiFiFix |
+| Project | Syria WiFi Fix for Google Pixel |
 | Developer | [Sadek XL](https://github.com/sadekxl) |
 | Brand | SadekLab |
 | Platform | Android |
