@@ -93,18 +93,20 @@ Changing a region setting does not guarantee that every connectivity issue will 
 <div align="center">
 
 ### Sadek XL
-**Project creator & developer**
+**Human creator, project owner & lead developer**
+
+Project direction, requirements, decisions, testing, review, and development work.
 
 [GitHub profile](https://github.com/sadekxl)
 
 ### Claude (Anthropic)
-**AI development assistant**
+**AI development collaborator**
 
-Assisted with the development process, problem-solving, and project documentation.
+Provided assistance with selected coding tasks, troubleshooting, and documentation under Sadek XL's direction.
 
 </div>
 
-SyriaWiFiFix was created and is maintained by Sadek XL. Claude is credited for AI assistance and is not a GitHub account contributor.
+**Built through human–AI collaboration.** Syria WiFi Fix is a hybrid project: Sadek XL is the creator and lead developer, responsible for the project's direction, decisions, integration, and validation. Claude contributed AI-assisted coding and problem-solving support. The project is not solely authored by Claude, and AI assistance does not replace the human creator's work or responsibility. Claude is acknowledged as an AI tool/collaborator, not represented as a GitHub account contributor.
 
 ## 🧩 Source reconstruction
 
